@@ -1,0 +1,3 @@
+numpy
+pytest          # tests only
+# fpga_udp: patched local build, see README.md (not on PyPI in this form)
